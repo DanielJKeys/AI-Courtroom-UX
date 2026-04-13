@@ -1,0 +1,6 @@
+{
+  "name": "AI Courtroom",
+  "description": "A multi-agent reinforcement learning simulation where AI agents (Prosecutor, Defense, and Judge) debate historical legal cases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
